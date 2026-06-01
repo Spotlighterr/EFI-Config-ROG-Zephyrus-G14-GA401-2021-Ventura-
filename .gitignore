@@ -1,0 +1,19 @@
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# OpenCore boot logs
+opencore-*.txt
+
+# Editor / IDE configuration
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+*.sln.docstates
